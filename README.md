@@ -1,2 +1,2 @@
 # DDCSstartup
-projet de marcher en ligne en équipe
+projet de marché en ligne en équipe
