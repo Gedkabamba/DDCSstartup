@@ -82,6 +82,9 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
     letter-spacing: -0.03em;
 }
 .logo span { color: var(--accent); }
+.sousLogo {
+   margi-left: -5px;
+}
 
 .nav-links {
     display: flex;
