@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+        <script>
+    // Anti-flash : appliquer le thème avant le premier paint
+        (function() {
+            const saved = localStorage.getItem('jd-theme');
+            const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', saved || system);
+        })();
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — DDCS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c2410c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1614" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DDCS">
+</head>
+<body class="page-enter">
+
+<nav class="navbar">
+    <a href="index.html" class="logo">DD<span>.</span>CS</a>
+    <ul class="nav-links">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="theme-toggle" aria-label="Basculer le thème" type="button">☾</button>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<main class="page">
+    <header class="page-header reveal">
+        <span class="eyebrow">Contact</span>
+        <h1>Dites-nous ce que vous voulez construire.</h1>
+        <p>Réponse sous 48h ouvrées. Si votre projet ne nous correspond pas, on vous le dit, et on vous oriente.</p>
+    </header>
+
+    <div class="contact-grid">
+        <aside class="reveal">
+            <h3 style="margin-bottom:1rem;">Direct</h3>
+            <p style="font-size:0.95rem;">
+                <strong>Email</strong><br>
+                <a href="mailto:hello@dccs.com">hello@ddcs.com</a>
+            </p>
+            <p style="font-size:0.95rem; margin-top:1.5rem;">
+                <strong>Adresse</strong><br>
+                Kinshasa, RDC<br>
+                Sur rendez-vous uniquement
+            </p>
+            <p style="font-size:0.95rem; margin-top:1.5rem;">
+                <strong>Délai</strong><br>
+                48h ouvrées pour une première réponse
+            </p>
+        </aside>
+
+        <form id="contactForm" class="reveal" novalidate>
+            <div class="form-group">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Sujet</label>
+                <select id="subject" name="subject">
+                    <option>Nouveau projet</option>
+                    <option>Audit / refonte</option>
+                    <option>Maintenance</option>
+                    <option>Autre</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Votre message</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="submitBtn">Envoyer le message</button>
+            <p class="form-success" id="formSuccess">Message envoyé. On revient vers vous sous 48h ouvrées.</p>
+            <p style="font-size:0.8rem; color:var(--ink-mute); margin-top:1rem;">
+                En envoyant ce formulaire, vous acceptez notre <a href="mentions-legales.html#confidentialite">politique de confidentialité</a>.
+            </p>
+        </form>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div>
+            <a href="index.html" class="logo">DD<span>.</span>CS</a>
+            <p style="margin-top:1rem; font-size:0.9rem;">Studio digital indépendant.<br>Basé à Kinshasa, actif partout.</p>
+        </div>
+        <div>
+            <h4>Navigation</h4>
+            <a href="services.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div>
+            <h4>Légal</h4>
+            <a href="mentions-legales.html#cgu">CGU</a>
+            <a href="mentions-legales.html#confidentialite">Confidentialité</a>
+            <a href="mailto:hello@ddcs.com">ddcs.com</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 DDCS. Tous droits réservés.</span>
+        <span>Fait à la main, sans template.</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

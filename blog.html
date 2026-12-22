@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+    <script>
+    // Anti-flash : appliquer le thème avant le premier paint
+        (function() {
+            const saved = localStorage.getItem('jd-theme');
+            const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', saved || system);
+        })();
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog — DDCS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c2410c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1614" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DDCS">
+</head>
+<body class="page-enter">
+
+<nav class="navbar">
+    <a href="index.html" class="logo">DD<span>.</span>CS</a>
+    <ul class="nav-links">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="theme-toggle" aria-label="Basculer le thème" type="button">☾</button>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<main class="page">
+    <header class="page-header reveal">
+        <span class="eyebrow">Blog</span>
+        <h1>Notes de terrain.</h1>
+        <p>Ce qu'on apprend en construisant des sites, en auditant ceux des autres, et en refusant les raccourcis. Publié irrégulièrement, écrit à la main.</p>
+    </header>
+
+    <div class="blog-filters">
+        <button class="filter-btn active" data-filter="all">Tout</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="code">Code</button>
+        <button class="filter-btn" data-filter="methode">Méthode</button>
+    </div>
+
+    <div class="notify-block reveal">
+    <div class="notify-block-content">
+        <h3>Recevoir les nouveaux articles</h3>
+        <p>Une notification à chaque publication. Pas de spam, pas de tracking.</p>
+    </div>
+    <button type="button" class="notify-btn">Activer les notifications</button>
+</div>
+
+    <!-- ============ LISTE DES ARTICLES ============ -->
+    <!-- POUR AJOUTER UN ARTICLE : copie un <a> ci-dessous, change le lien, la catégorie (data-cat), l'image et le texte. -->
+    <div class="articles" id="articlesList">
+
+        <a href="blog-article.html" class="article-card reveal" data-cat="design">
+            <div class="article-thumb">Article</div>
+            <div>
+                <div class="article-meta">Design · 12 janvier 2025 · 5 min</div>
+                <h3>Pourquoi on refuse les templates générés par IA</h3>
+                <p>Un site généré sans décision humaine se reconnaît en trois secondes. Voici les marqueurs qu'on traque, et ce qu'on fait à la place.</p>
+            </div>
+        </a>
+
+        <a href="blog-article.html" class="article-card reveal" data-cat="code">
+            <div class="article-thumb">Article</div>
+            <div>
+                <div class="article-meta">Code · 28 décembre 2024 · 7 min</div>
+                <h3>Réduire une palette de sept couleurs à une seule</h3>
+                <p>Retour sur une refonte où on a supprimé six couleurs d'accent. Ce qu'on a gagné : de la lisibilité, du contraste, et une identité claire.</p>
+            </div>
+        </a>
+
+        <a href="blog-article.html" class="article-card reveal" data-cat="methode">
+            <div class="article-thumb">Article</div>
+            <div>
+                <div class="article-meta">Méthode · 14 décembre 2024 · 4 min</div>
+                <h3>Ce qu'on refuse de faire pour un client</h3>
+                <p>Faux témoignages, prix masqués, témoignages inventés. On a une courte liste de choses qu'on ne fera pas, même si on nous le demande.</p>
+            </div>
+        </a>
+
+        <a href="blog-article.html" class="article-card reveal" data-cat="design">
+            <div class="article-thumb">Article</div>
+            <div>
+                <div class="article-meta">Design · 2 décembre 2024 · 6 min</div>
+                <h3>Le contraste 4.5:1, c'est un plancher, pas un objectif</h3>
+                <p>Sur un écran mal calibré, un texte au contraste minimum devient illisible. On vise 7:1 sur les textes de corps, et on explique pourquoi.</p>
+            </div>
+        </a>
+
+        <a href="blog-article.html" class="article-card reveal" data-cat="code">
+            <div class="article-thumb">Article</div>
+            <div>
+                <div class="article-meta">Code · 20 novembre 2024 · 8 min</div>
+                <h3>Faire un site rapide sans framework</h3>
+                <p>HTML, CSS, un peu de JavaScript. Retour sur un projet livré en 3 semaines qui score 98 sur Lighthouse sans build ni dépendance.</p>
+            </div>
+        </a>
+
+    </div>
+
+    <div id="noResults" style="display:none; padding:3rem; text-align:center; color:var(--ink-mute);">
+        Aucun article dans cette catégorie pour le moment.
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div>
+            <a href="index.html" class="logo">DDCS<span>.</span>DDCS</a>
+            <p style="margin-top:1rem; font-size:0.9rem;">Studio digital indépendant.<br>Basé à Kinshasa, actif partout.</p>
+        </div>
+        <div>
+            <h4>Navigation</h4>
+            <a href="services.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div>
+            <h4>Légal</h4>
+            <a href="mentions-legales.html#cgu">CGU</a>
+            <a href="mentions-legales.html#confidentialite">Confidentialité</a>
+            <a href="mailto:hello@ddcs.com">hello@ddcs.com</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 DDCS. Tous droits réservés.</span>
+        <span>Fait à la main, sans template.</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

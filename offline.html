@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hors-ligne — DDCS</title>
+    <meta name="robots" content="noindex">
+    <script>
+        (function() {
+            const saved = localStorage.getItem('jd-theme');
+            const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', saved || system);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-enter">
+
+<nav class="navbar">
+     <a href="index.html" class="logo">DD<span>.</span>CS</a>
+    <button class="theme-toggle" aria-label="Basculer le thème" type="button">☾</button>
+</nav>
+
+<main class="offline-page">
+    <div class="offline-content">
+        <div class="offline-signal" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+
+        <span class="eyebrow">Hors-ligne</span>
+        <h1>La connexion est partie prendre un café.</h1>
+        <p>
+            Vous êtes actuellement déconnecté. Les pages que vous avez déjà visitées
+            restent accessibles depuis le cache. On vous prévient dès que le réseau revient.
+        </p>
+
+        <div class="offline-actions">
+            <button type="button" class="btn btn-primary" id="retryBtn">
+                Réessayer maintenant
+            </button>
+            <a href="index.html" class="btn btn-outline">Retour à l'accueil</a>
+        </div>
+
+        <div class="offline-status" id="offlineStatus" role="status" aria-live="polite">
+            <span class="dot"></span>
+            <span>En attente du réseau…</span>
+        </div>
+
+        <div class="offline-pages">
+            <h2>Pages disponibles en cache</h2>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+<script>
+    // Reconnexion automatique quand le réseau revient
+    window.addEventListener('online', () => {
+        const status = document.getElementById('offlineStatus');
+        if (status) {
+            status.innerHTML = '<span class="dot dot-online"></span><span>Réseau rétabli. Redirection…</span>';
+        }
+        setTimeout(() => { window.location.href = 'index.html'; }, 1200);
+    });
+
+    document.getElementById('retryBtn').addEventListener('click', () => {
+        if (navigator.onLine) {
+            window.location.href = 'index.html';
+        } else {
+            const status = document.getElementById('offlineStatus');
+            status.innerHTML = '<span class="dot dot-pending"></span><span>Toujours hors-ligne. Nouvelle tentative dans quelques secondes.</span>';
+            setTimeout(() => {
+                if (navigator.onLine) window.location.href = 'index.html';
+            }, 3000);
+        }
+    });
+</script>
+</body>
+</html>

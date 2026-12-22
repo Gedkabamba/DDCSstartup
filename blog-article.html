@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+    <script>
+    // Anti-flash : appliquer le thème avant le premier paint
+        (function() {
+            const saved = localStorage.getItem('jd-theme');
+            const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', saved || system);
+        })();
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pourquoi on refuse les templates IA — DDCS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c2410c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1614" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DDCS">
+</head>
+<body class="page-enter">
+
+<nav class="navbar">
+    <a href="index.html" class="logo">DD<span>.</span>CS</a> 
+    <ul class="nav-links">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="theme-toggle" aria-label="Basculer le thème" type="button">☾</button>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<main class="page">
+    <article class="article-body">
+        <header style="margin-bottom:2.5rem;">
+            <a href="blog.html" style="font-size:0.85rem;">← Retour au blog</a>
+            <div class="article-meta" style="margin-top:1.5rem;">Design · 12 janvier 2025 · 5 min de lecture</div>
+            <h1 style="margin-top:0.75rem;">Pourquoi on refuse les templates générés par IA</h1>
+            <p style="font-size:1.15rem; color:var(--ink-soft); margin-top:1rem;">Un site généré sans décision humaine se reconnaît en trois secondes. Voici les marqueurs qu'on traque, et ce qu'on fait à la place.</p>
+        </header>
+
+        <!-- ================= CONTENU DE L'ARTICLE ================= -->
+        <p>Quand on reçoit un site à auditer, on sait en dix secondes s'il a été généré sans relecture. Ce n'est pas une question de goût : ce sont des marqueurs objectifs, répétables, qu'on retrouve à l'identique sur des dizaines de projets.</p>
+
+        <h2>Trois marqueurs qu'on voit partout</h2>
+        <p>Premier marqueur : le dégradé violet-rose qui commence en haut à gauche et finit en bas à droite, sur à peu près tous les titres. Deuxième : les trois cartes de features alignées au pixel près, avec une icône Lucide par carte. Troisième : un fond blanc pur <code>#ffffff</code> qui fatigue l'œil à la lecture longue.</p>
+
+        <blockquote>Aucun de ces marqueurs n'est grave seul. Ensemble, ils signent un site que personne n'a regardé.</blockquote>
+
+        <h2>Ce qu'on fait à la place</h2>
+        <p>On commence par se demander ce que le site doit dire. Pas ce qu'il doit montrer. Une fois qu'on a la phrase, on choisit un accent unique, deux polices, et une hiérarchie typographique. Le reste découle du contenu, pas l'inverse.</p>
+        <p>Concrètement, pour un site de studio comme celui-ci :</p>
+        <ul>
+            <li>Un accent ambre, pas un violet générique</li>
+            <li>Une police d'affichage à empattement, une police de corps sans</li>
+            <li>Un fond blanc cassé chaud, pas un blanc pur</li>
+            <li>Des rayons de bordure hiérarchisés (4px, 8px, 16px)</li>
+            <li>Le contraste mesuré, pas estimé</li>
+        </ul>
+
+        <h2>Le test en une question</h2>
+        <p>Si vous montrez votre site à quelqu'un qui ne vous connaît pas, et qu'il vous dit « ah oui, c'est un site généré », c'est qu'il manque une décision quelque part. La bonne nouvelle, c'est que ça se corrige.</p>
+        <p>C'est exactement le travail qu'on fait en audit. Si votre site vous ressemble de moins en moins, <a href="contact.html">parlons-en</a>.</p>
+        <!-- ================= FIN CONTENU ================= -->
+
+        <footer style="margin-top:4rem; padding-top:2rem; border-top:1px solid var(--border); font-size:0.9rem; color:var(--ink-mute);">
+            Publié le 12 janvier 2025 · Par John Doe
+        </footer>
+    </article>
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div>
+            <a href="index.html" class="logo">DD<span>.</span>CS</a>
+            <p style="margin-top:1rem; font-size:0.9rem;">Studio digital indépendant.<br>Basé à Kinshasa, actif partout.</p>
+        </div>
+        <div>
+            <h4>Navigation</h4>
+            <a href="services.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div>
+            <h4>Légal</h4>
+            <a href="mentions-legales.html#cgu">CGU</a>
+            <a href="mentions-legales.html#confidentialite">Confidentialité</a>
+            <a href="mailto:hello@ddcs.com">hello@ddcs.com</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 DDCS. Tous droits réservés.</span>
+        <span>Fait à la main, sans template.</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

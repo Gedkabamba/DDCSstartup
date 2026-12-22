@@ -1,0 +1,48 @@
+{
+  "name": "DDCS — Studio digital",
+  "short_name": "DDCS",
+  "description": "Studio digital indépendant. Sites et applications web faits à la main.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#faf8f4",
+  "theme_color": "#c2410c",
+  "lang": "fr",
+  "dir": "ltr",
+  "categories": ["business", "productivity", "design"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Blog",
+      "short_name": "Blog",
+      "url": "./blog.html",
+      "description": "Notes de terrain"
+    },
+    {
+      "name": "Contact",
+      "short_name": "Contact",
+      "url": "./contact.html",
+      "description": "Nous écrire"
+    }
+  ]
+}

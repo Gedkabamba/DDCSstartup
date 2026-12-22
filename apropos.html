@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+    <script>
+    // Anti-flash : appliquer le thème avant le premier paint
+        (function() {
+            const saved = localStorage.getItem('jd-theme');
+            const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', saved || system);
+        })();
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos — DDCS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c2410c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1614" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DDCS">
+</head>
+<body class="page-enter">
+
+<nav class="navbar">
+    <a href="index.html" class="logo">DD<span>.</span>CS</a>
+    <ul class="nav-links">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="theme-toggle" aria-label="Basculer le thème" type="button">☾</button>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<main class="page">
+    <header class="page-header reveal">
+        <span class="eyebrow">À propos</span>
+        <h1>Un studio, quatre personnes, zéro template.</h1>
+    </header>
+
+    <div class="about-grid">
+        <div class="about-text reveal">
+            <p>DDCS est né en 2020 d'un constat simple : la plupart des sites livrés aux petites entreprises se ressemblent, parce qu'ils sont générés sans décision humaine. On a décidé de faire l'inverse.</p>
+            <blockquote class="pullquote">« Un site, ça se regarde. Si personne ne l'a regardé avant de le livrer, ça se voit. »</blockquote>
+            <p>On travaille en petites équipes, sur un nombre limité de projets à la fois. Chaque livraison passe par une relecture humaine : contrastes, textes, parcours utilisateur.</p>
+            <p>On ne promet pas de miracles. On promet du travail fini, du code lisible, et des choix assumés que vous pouvez défendre devant vos propres clients.</p>
+        </div>
+        <aside class="reveal">
+            <h3 style="margin-bottom:1rem;">Nos principes</h3>
+            <ul class="values">
+                <li><strong>Un accent, pas cinq</strong><span>Couleur</span></li>
+                <li><strong>Deux polices maximum</strong><span>Typo</span></li>
+                <li><strong>Contraste 4.5:1 minimum</strong><span>Accessibilité</span></li>
+                <li><strong>Code livré au client</strong><span>Propriété</span></li>
+                <li><strong>Prix annoncé avant devis</strong><span>Transparence</span></li>
+            </ul>
+        </aside>
+    </div>
+
+    <section style="margin-top:5rem;">
+        <header class="page-header reveal">
+            <span class="eyebrow">Équipe</span>
+            <h2>Les personnes derrière le studio.</h2>
+            <p>Quatre profils complémentaires, un seul standard de qualité.</p>
+        </header>
+        <div class="team-list">
+            <div class="team-member reveal">
+                <div class="initials">JD</div>
+                <h3>John Doe</h3>
+                <p>Fondateur & directeur technique</p>
+            </div>
+            <div class="team-member reveal">
+                <div class="initials">AM</div>
+                <h3>Alice Martin</h3>
+                <p>Designer produit</p>
+            </div>
+            <div class="team-member reveal">
+                <div class="initials">TR</div>
+                <h3>Thomas Richard</h3>
+                <p>Développeur front-end</p>
+            </div>
+            <div class="team-member reveal">
+                <div class="initials">SK</div>
+                <h3>Sarah Koné</h3>
+                <p>Cheffe de projet</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div>
+            <a href="index.html" class="logo">DD<span>.</span>CS</a>
+            <p style="margin-top:1rem; font-size:0.9rem;">Studio digital indépendant.<br>Basé à Kinshasa, actif partout.</p>
+        </div>
+        <div>
+            <h4>Navigation</h4>
+            <a href="services.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div>
+            <h4>Légal</h4>
+            <a href="mentions-legales.html#cgu">CGU</a>
+            <a href="mentions-legales.html#confidentialite">Confidentialité</a>
+            <a href="mailto:hello@ddcs.com">hello@ddcs.com</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 DD.CS Tous droits réservés.</span>
+        <span>Fait à la main, sans template.</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

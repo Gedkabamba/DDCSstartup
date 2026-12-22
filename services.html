@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+<script>
+    // Anti-flash : appliquer le thème avant le premier paint
+        (function() {
+            const saved = localStorage.getItem('jd-theme');
+            const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', saved || system);
+        })();
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DDCS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+   
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c2410c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1614" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DDCS">
+</head>
+<body class="page-enter">
+<nav class="navbar">
+    <a href="index.html" class="logo">DD<span>.</span>CS</a>
+    <ul class="nav-links">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="theme-toggle" aria-label="Basculer le thème" type="button">☾</button>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<main class="page">
+    <header class="page-header reveal">
+        <span class="eyebrow">Services</span>
+        <h1>Ce qu'on fait, et ce qu'on ne fait pas.</h1>
+        <p>On préfère dire non à un projet qui ne nous correspond pas plutôt que de livrer un site qu'on n'assumerait pas. Voici le périmètre exact de notre travail.</p>
+    </header>
+
+    <div class="service-list">
+        <article class="service-item featured reveal">
+            <div class="service-num">01</div>
+            <div class="service-body">
+                <h3>Sites & applications web</h3>
+                <p>Du site vitrine à la plateforme métier. Stack maîtrisée, code livré avec le projet, hébergement au choix du client. Délai moyen : 4 à 10 semaines selon la complexité.</p>
+                <div class="service-tags">
+                    <span class="tag">HTML · CSS · JS</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">React</span>
+                </div>
+            </div>
+        </article>
+        <article class="service-item reveal">
+            <div class="service-num">02</div>
+            <div class="service-body">
+                <h3>Design produit & UI/UX</h3>
+                <p>Wireframes, maquettes haute fidélité, système de design documenté. Contrastes vérifiés, hiérarchie testée sur de vrais utilisateurs.</p>
+                <div class="service-tags">
+                    <span class="tag">Figma</span>
+                    <span class="tag">Design system</span>
+                    <span class="tag">Tests utilisateurs</span>
+                </div>
+            </div>
+        </article>
+        <article class="service-item reveal">
+            <div class="service-num">03</div>
+            <div class="service-body">
+                <h3>Audit & refonte</h3>
+                <p>On reprend l'existant : rapport écrit, priorités chiffrées, corrections appliquées avec vous. Pas de refonte totale si une correction ciblée suffit.</p>
+                <div class="service-tags">
+                    <span class="tag">Audit technique</span>
+                    <span class="tag">Accessibilité</span>
+                    <span class="tag">Performance</span>
+                </div>
+            </div>
+        </article>
+        <article class="service-item reveal">
+            <div class="service-num">04</div>
+            <div class="service-body">
+                <h3>Maintenance & accompagnement</h3>
+                <p>Un forfait mensuel clair, sans engagement de durée. Vous pouvez arrêter à tout moment, le code est déjà chez vous.</p>
+                <div class="service-tags">
+                    <span class="tag">Support</span>
+                    <span class="tag">Évolutions</span>
+                    <span class="tag">Sans engagement</span>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <div style="margin-top:4rem; padding:2rem; background:var(--bg-elevated); border-radius:var(--radius-lg);">
+        <h2 style="font-size:1.4rem;">Ce qu'on ne fait pas</h2>
+        <ul class="values" style="margin-top:1rem;">
+            <li><strong>Templates pré-faits</strong><span>On code, on n'assemble pas</span></li>
+            <li><strong>Témoignages inventés</strong><span>Zéro avis client fictif</span></li>
+            <li><strong>Prix surprise</strong><span>Devis chiffré avant signature</span></li>
+            <li><strong>Vente de données</strong><span>Ni vous, ni vos utilisateurs</span></li>
+        </ul>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div>
+            <a href="index.html" class="logo">DD<span>.</span>CS</a>
+            <p style="margin-top:1rem; font-size:0.9rem;">Studio digital indépendant.<br>Basé à Kinshasa, actif partout.</p>
+        </div>
+        <div>
+            <h4>Navigation</h4>
+            <a href="services.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div>
+            <h4>Légal</h4>
+            <a href="mentions-legales.html#cgu">CGU</a>
+            <a href="mentions-legales.html#confidentialite">Confidentialité</a>
+            <a href="mailto:hello@ddcs.com">hello@ddcs.com</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 DDCS. Tous droits réservés.</span>
+        <span>Fait à la main, sans template.</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

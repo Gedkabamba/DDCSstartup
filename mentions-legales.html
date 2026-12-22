@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+        <script>
+    // Anti-flash : appliquer le thème avant le premier paint
+        (function() {
+            const saved = localStorage.getItem('jd-theme');
+            const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', saved || system);
+        })();
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentions légales — DDCS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c2410c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1614" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DDCS">
+</head>
+<body class="page-enter">
+
+<nav class="navbar">
+    <a href="index.html" class="logo">DD<span>.</span>CS</a>
+    <ul class="nav-links">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="theme-toggle" aria-label="Basculer le thème" type="button">☾</button>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<main class="page">
+    <header class="page-header">
+        <span class="eyebrow">Légal</span>
+        <h1>Mentions légales</h1>
+        <p>Dernière mise à jour : janvier 2025</p>
+    </header>
+
+    <div class="legal">
+        <div class="notice">
+            <strong> À faire relire avant mise en ligne.</strong> Ce texte est un squelette généré, adapté à l'activité de DD.CS Il doit être vérifié par un juriste avant publication.
+        </div>
+
+        <section id="cgu">
+            <h2>Conditions générales d'utilisation</h2>
+            <p>Le site ddcs.com est édité par DDCS, studio digital indépendant. L'utilisation du site implique l'acceptation pleine et entière des présentes conditions.</p>
+            <h3 style="font-size:1.1rem; margin-top:1.5rem;">1. Objet</h3>
+            <p>Le site a pour objet de présenter les services de DDCS et de permettre la prise de contact.</p>
+            <h3 style="font-size:1.1rem; margin-top:1.5rem;">2. Contenus</h3>
+            <p>Les textes, images et éléments graphiques du site sont la propriété de DDCS, sauf mention contraire. Toute reproduction non autorisée est interdite.</p>
+            <h3 style="font-size:1.1rem; margin-top:1.5rem;">3. Responsabilité</h3>
+            <p>DDCS s'efforce d'assurer l'exactitude des informations diffusées, sans pouvoir garantir l'absence totale d'erreurs. Le site peut être modifié à tout moment.</p>
+        </section>
+
+        <section id="confidentialite" style="margin-top:3rem;">
+            <h2>Politique de confidentialité</h2>
+            <p>Cette politique décrit les données collectées via le formulaire de contact et leur utilisation.</p>
+            <h3 style="font-size:1.1rem; margin-top:1.5rem;">1. Données collectées</h3>
+            <ul>
+                <li>Nom complet</li>
+                <li>Adresse email</li>
+                <li>Contenu du message</li>
+            </ul>
+            <h3 style="font-size:1.1rem; margin-top:1.5rem;">2. Finalité</h3>
+            <p>Les données sont collectées uniquement pour répondre à votre demande de contact. Elles ne sont ni revendues, ni cédées à des tiers.</p>
+            <h3 style="font-size:1.1rem; margin-top:1.5rem;">3. Durée de conservation</h3>
+            <p>Les messages sont conservés 24 mois maximum après le dernier échange, puis supprimés.</p>
+            <h3 style="font-size:1.1rem; margin-top:1.5rem;">4. Vos droits</h3>
+            <p>Vous disposez d'un droit d'accès, de rectification et de suppression de vos données. Pour l'exercer : <a href="mailto:hello@ddcs.com">hello@ddcs.com</a>.</p>
+            <h3 style="font-size:1.1rem; margin-top:1.5rem;">5. Cookies</h3>
+            <p>Ce site n'utilise aucun cookie de tracking ni outil d'analyse tiers.</p>
+        </section>
+
+        <section style="margin-top:3rem;">
+            <h2>Éditeur</h2>
+            <p>
+                DDCS<br>
+                Kinshasa, République démocratique du Congo<br>
+                Email : <a href="mailto:hello@ddcs.com">hello@ddcsp.com</a>
+            </p>
+        </section>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div>
+            <a href="index.html" class="logo">DD<span>.</span>CS</a>
+            <p style="margin-top:1rem; font-size:0.9rem;">Studio digital indépendant.<br>Basé à Kinshasa, actif partout.</p>
+        </div>
+        <div>
+            <h4>Navigation</h4>
+            <a href="services.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div>
+            <h4>Légal</h4>
+            <a href="mentions-legales.html#cgu">CGU</a>
+            <a href="mentions-legales.html#confidentialite">Confidentialité</a>
+            <a href="mailto:hello@ddcs.com">hello@ddcs.com</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 DDCS. Tous droits réservés.</span>
+        <span>Fait à la main, sans template.</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
