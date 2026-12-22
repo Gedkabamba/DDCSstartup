@@ -84,6 +84,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .logo span { color: var(--accent); }
 .sousLogo {
    margi-left: -5px;
+   font-size: 1.2;
 }
 
 .nav-links {
