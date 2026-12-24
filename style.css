@@ -149,8 +149,8 @@ h5{
 .marquee{
    overflo: hidden;
    white-space: nowrap;
-   background: #111827;
-   color: #ffffff;
+   background: var(--accent);
+   color: white;
    padding: 10;
 }
 .marquee p{
@@ -158,6 +158,17 @@ h5{
    paddineg-left: 100%;
    margin: 0;
    animation: defilement 12s linear infinite;
+}
+.marquee::hover p{
+   animation-play-state: paused;
+}
+@keyframes defilement{
+   0%{
+      transform: traslateX(0);
+   }
+   100% {
+      transform: translateX(-100%);
+   }
 }
 .hero {
     padding: 5rem 6% 6rem;
