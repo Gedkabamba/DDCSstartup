@@ -145,6 +145,20 @@ h5{
 }
 
 /* ============ HERO (index) ============ */
+
+.marquee{
+   overflo: hidden;
+   white-space: nowrap;
+   background: #111827;
+   color: #ffffff;
+   padding: 10;
+}
+.marquee p{
+   display: inline-block;
+   paddineg-left: 100%;
+   margin: 0;
+   animation: defilement 12s linear infinite;
+}
 .hero {
     padding: 5rem 6% 6rem;
     max-width: 1100px;
