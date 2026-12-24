@@ -147,7 +147,6 @@ h5{
 /* ============ HERO (index) ============ */
 
 .marquee{
-   margin-top: 44px;
    position: fixed;
    top: 0;
    left: 0;
@@ -156,7 +155,7 @@ h5{
    overflo: hidden;
    white-space: nowrap;
    background: var(--accent);
-   color: #ffffff;
+   color: #eeeeee;
    padding: 10px 0;
 }
 .marquee p{
