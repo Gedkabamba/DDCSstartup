@@ -147,27 +147,32 @@ h5{
 /* ============ HERO (index) ============ */
 
 .marquee{
+   margin-top: 44px;
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   z-index: 9999;
    overflo: hidden;
    white-space: nowrap;
    background: var(--accent);
-   color: white;
-   padding: 10;
+   color: #ffffff;
+   padding: 10px 0;
 }
 .marquee p{
    display: inline-block;
-   paddineg-left: 100%;
    margin: 0;
-   animation: defilement 12s linear infinite;
+   animation: defilement-gauche-droite 12s linear infinite;
 }
 .marquee::hover p{
    animation-play-state: paused;
 }
-@keyframes defilement{
+@keyframes defilement-gauche-droite{
    0%{
-      transform: traslateX(0);
+      transform: traslateX(-100%);
    }
    100% {
-      transform: translateX(-100%);
+      transform: translateX(100vw);
    }
 }
 .hero {
