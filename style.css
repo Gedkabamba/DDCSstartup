@@ -81,11 +81,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
     letter-spacing: -0.03em;
 }
 .logo span { color: var(--accent); }
-h5{
-   margin-left: -5px;
-   margin-top: 5px;
-   font-size: 1.2;
-}
 
 .nav-links {
     display: flex;
@@ -144,35 +139,6 @@ h5{
 }
 
 /* ============ HERO (index) ============ */
-
-.marquee{
-   overflow: hidden;
-   width: 100%;
-   white-space: nowrap;
-   background: var(--accent);
-   color: #ffffff !important;
-   padding: 8px 10px;
-}
-.marquee p{
-   display: inline-block;
-   margin: 0;
-   color: #ffffff !important;
-   animation: defilement-gauche-droite 12s linear infinite;
-}
-.marquee:hover p {
-   animation-play-state: paused;
-}
-@keyframes defilement-gauche-droite {
-   0%{
-      transform: translateX(-100%);
-   }
-   55%{
-      transform: translateX(calc(100vw - 100%);
-   }
-   100%{
-      transform: translateX(-100%);
-   }
-}
 .hero {
     padding: 5rem 6% 6rem;
     max-width: 1100px;
