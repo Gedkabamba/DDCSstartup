@@ -159,14 +159,13 @@ h5{
    color: #ffffff !important;
    animation: defilement-gauche-droite 12s linear infinite;
 }
-.marquee:hover p{
+.marquee:hover p {
    animation-play-state: paused;
 }
-@keyframes defilement-gauche-droite{
-   0%{
+@keyframes defilement-gauche-droite {
+   0% {
       transform: translateX(-100%);
    }
-   45%
    55% {
       transform: translateX(calc(100vw - 100%);
    }
