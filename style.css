@@ -167,8 +167,7 @@ h5{
       transform: traslateX(-100%);
    }
    45%
-   55%
-   100% {
+   55% {
       transform: translateX(calc(100vw - 100%);
    }
    100% {
