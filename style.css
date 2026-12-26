@@ -117,54 +117,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 
 /* ============ LAYOUT ============ */
-.marquee {
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-  overflow: hidden;
-  white-space: nowrap;
-  background: var(--accent);
-  color: #ffffff !important;
-  padding: 8px 10px;
-}
-
-.marquee p {
-  display: inline-block;
-  margin: 0;
-  color: #ffffff !important;
-  font-size: 0.95rem;
-  will-change: transform;
-  animation: defilement-gauche-droite 12s linear infinite;
-}
-
-.marquee:hover p {
-  animation-play-state: paused;
-}
-
-@keyframes defilement-gauche-droite {
-  0% {
-    transform: translateX(-100%);
-  }
-  55% {
-    transform: translateX(calc(100% - 20px));
-  }
-  100% {
-    transform: translateX(-100%);
-  }
-}
-
-/* Ajustement spécifique téléphone */
-
-@media (max-width: 768px) {
-  .marquee {
-    padding: 6px 8px;
-  }
-
-  .marquee p {
-    font-size: 0.82rem;
-    animation-duration: 9s;
-  }
-}
 
 .page {
     max-width: 1100px;
