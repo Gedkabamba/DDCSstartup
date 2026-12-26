@@ -118,6 +118,9 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ============ LAYOUT ============ */
 .marquee {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
   overflow: hidden;
   white-space: nowrap;
   background: var(--accent);
@@ -129,6 +132,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   display: inline-block;
   margin: 0;
   color: #ffffff !important;
+  font-size: 0.95rem;
+  will-change: transform;
   animation: defilement-gauche-droite 12s linear infinite;
 }
 
@@ -141,10 +146,23 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
     transform: translateX(-100%);
   }
   55% {
-    transform: translateX(calc(100vw - 100%));
+    transform: translateX(calc(100% - 20px));
   }
   100% {
     transform: translateX(-100%);
+  }
+}
+
+/* Ajustement spécifique téléphone */
+
+@media (max-width: 768px) {
+  .marquee {
+    padding: 6px 8px;
+  }
+
+  .marquee p {
+    font-size: 0.82rem;
+    animation-duration: 9s;
   }
 }
 
